@@ -71,10 +71,6 @@ To add a project, add an entry to the `projects` list. `name` must match the Git
 
 For a new language, also add its color to `languageColors` in the same file.
 
-## Deploying
-
-The site needs no environment variables. On [Vercel](https://vercel.com/new), import the repository and deploy with the default settings.
-
 ## Contact
 
 - Email: [bernardozplz@gmail.com](mailto:bernardozplz@gmail.com)
