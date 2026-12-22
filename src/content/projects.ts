@@ -29,6 +29,7 @@ export const projects: Project[] = [
       pt: "Projeto pessoal: um site de gerenciamento de tarefas.",
       en: "A personal project: a task management website.",
     },
+    demo: "https://secret-base-ten.vercel.app ",
   },
   {
     name: "Jojodle",
